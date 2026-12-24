@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "recon": {
+      "command": "node",
+      "args": ["/absolute/path/to/yestack-take-home/dist/src/mcp/stdio.js"],
+      "env": { "RECON_PROVIDER": "offline" }
+    }
+  }
+}
