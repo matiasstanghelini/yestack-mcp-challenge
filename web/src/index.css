@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+/* shadcn-style tokens used by beUI components */
+:root {
+  --background: oklch(99% 0 0);
+  --foreground: oklch(18% 0 0);
+  --card: oklch(100% 0 0);
+  --card-foreground: oklch(18% 0 0);
+  --muted: oklch(96% 0 0);
+  --muted-foreground: oklch(50% 0 0);
+  --primary: oklch(45% 0.16 265);
+  --primary-foreground: oklch(99% 0 0);
+  --border: oklch(15% 0 0 / 0.1);
+  --ring: oklch(55% 0.16 265);
+  --destructive: oklch(58% 0.22 27);
+  /* beUI theme tokens (https://beui.dev/r/theme.json) */
+  --border-strong: oklch(15% 0 0 / 0.12);
+  --neon: oklch(80% 0.22 145);
+  --success: oklch(70% 0.18 155);
+  --warning: oklch(78% 0.18 75);
+  --glass-bg: oklch(99% 0 0 / 0.55);
+  --glass-border: oklch(15% 0 0 / 0.08);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --color-border-strong: var(--border-strong);
+  --color-neon: var(--neon);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --animate-shimmer: shimmer 2.5s linear infinite;
+}
+
+@keyframes shimmer {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+@utility scrollbar-hide {
+  &::-webkit-scrollbar { display: none; }
+  scrollbar-width: none;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
